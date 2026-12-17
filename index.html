@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ece4d3"><meta name="description" content="MoneyWise — a pocket money and savings tracker for students.">
+<title>MoneyWise — Pocket Money Journal</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><span>₹</span><span>₹</span><span>✦</span><span>₹</span><span>★</span></div>
+<header class="mobile-top"><a class="brand" href="#" data-page="home">Money<span>Wise</span></a><button class="hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button></header>
+<aside class="sidebar" id="sidebar"><div class="brand desktop-brand">Money<span>Wise</span><small>YOUR POCKET JOURNAL</small></div><nav id="sideNav">
+<button data-page="home" class="nav-item active">⌂ <span>Home</span></button><button data-page="history" class="nav-item">▤ <span>History</span></button><button data-page="goal" class="nav-item">◎ <span>My Goal</span></button><button data-page="budgets" class="nav-item">▥ <span>Budgets</span></button><button data-page="coach" class="nav-item">✦ <span>Money Coach</span></button><button data-page="simulator" class="nav-item">◷ <span>Simulator</span></button><button data-page="quiz" class="nav-item">? <span>Money Quiz</span></button><button data-page="badges" class="nav-item">♛ <span>Badges</span></button><button data-page="settings" class="nav-item">⚙ <span>Settings</span></button>
+</nav><div class="side-foot">Small steps. Big savings. <b>₹</b></div></aside>
+<div class="overlay" id="overlay"></div>
+<main id="appMain"><div class="page-head"><div><p class="eyebrow">YOUR MONEY, YOUR PLAN</p><h1 id="pageTitle">Your money journal<span class="scribble">✦</span></h1><p id="pageSub">A little clarity makes every rupee count.</p></div><button class="primary desktop-add" data-action="add">＋ Add entry</button></div><section id="view" aria-live="polite"></section></main>
+<nav class="bottom-nav" aria-label="Main navigation"><button data-page="home" class="active">⌂<small>Home</small></button><button data-page="history">▤<small>History</small></button><button data-page="goal">◎<small>Goal</small></button><button class="fab" data-action="add" aria-label="Add entry">＋</button></nav>
+<div id="modalRoot"></div><div id="toastRoot" class="toast-root" aria-live="polite"></div>
+<script src="app.js"></script></body></html>
