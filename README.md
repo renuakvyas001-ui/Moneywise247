@@ -64,6 +64,7 @@ moneywise/
 ```
 
 ## Tools, libraries, fonts and AI disclosure
+ai tools uses to create moneywise claude code and chatgpt and some own coding knowledge 
 - Languages: HTML5, CSS3 and vanilla JavaScript (ES6).
 - Browser APIs: LocalStorage, FileReader, Blob, URL and Intl.NumberFormat.
 - External libraries/frameworks: none.
